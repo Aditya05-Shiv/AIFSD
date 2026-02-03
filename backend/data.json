@@ -1,0 +1,16 @@
+[
+  {
+    "id": "1",
+    "name": "Sample Data",
+    "age": 30,
+    "city": "New York"
+  },
+  [
+    {
+      "id": "1",
+      "name": "Sample Data",
+      "age": 30,
+      "city": "New York"
+    }
+  ]
+]
